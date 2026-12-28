@@ -1,3 +1,10 @@
+<a href="https://dylank09.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/knot-dark.webp">
+    <img src="assets/knot-light.webp" width="100%" alt="A Celtic knot woven from blue and gold wire comes apart into flowing strings, then weaves itself back together">
+  </picture>
+</a>
+
 ### Hi, I'm Dylan
 
 I build payment products, the systems underneath them, and the agents that help ship both.
