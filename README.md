@@ -9,7 +9,7 @@
 
 I build payment products, the systems underneath them, and the agents that help ship both.
 
-I'm the technical lead for BECS Direct Debit at Adyen in Sydney. Before that I was at AWS CloudWatch, on the team that stores the metrics AWS and many other companies rely on.
+I'm a software engineer at Adyen in Sydney, leading the engineering work on BECS Direct Debit. Before that I was at AWS CloudWatch, on the team that stores the metrics AWS and many other companies rely on.
 
 **Things I've made**
 
