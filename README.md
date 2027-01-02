@@ -7,7 +7,7 @@
 
 ### Hi, I'm Dylan
 
-I work on payments at Adyen. I also build things for myself, and share them.
+I work on payments at Adyen, and build things for myself on the side.
 
 I'm a software engineer at Adyen in Sydney, leading the engineering work on BECS Direct Debit. Before that I was at AWS CloudWatch, on the team that stores the metrics AWS and many other companies rely on.
 
